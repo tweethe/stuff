@@ -1,1 +1,1 @@
-# Exile-R-
+Draw a probability curve. Get code that follows it. Exile (R) is a fast Rust desktop editor for shaping how random values are distributed, then exporting a paste-ready sampler in Java, JavaScript, Python, Rust, C++ and C#. Blend 22 shapes, roll mixes in styles like Smooth, Spiky or Chaos, record your own click rhythm, and preview exactly what the generated code will produce.
